@@ -1,1 +1,29 @@
-<!doctype html><meta name="viewport" content="width=device-width"><h1>It works - v0.1</h1>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tracker</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Tracker</h1>
+    <label for="level">Level, 0 to 10</label>
+    <output id="value" for="level">5</output>
+    <input id="level" type="range" min="0" max="10" step="1" value="5">
+    <button id="save" type="button" disabled>Save</button>
+    <p id="status" role="status"></p>
+    <h2>Saved entries</h2>
+    <ul id="list"></ul>
+    <footer>
+      <p>Version <span id="version">not yet known</span></p>
+      <p id="storage">Checking storage…</p>
+    </footer>
+  </main>
+</body>
+</html>
