@@ -73,7 +73,7 @@ async function startServiceWorker() {
     $('version').textContent = event.data.version;
   });
   navigator.serviceWorker.startMessages();
-  await navigator.serviceWorker.register('/sw.js');
+  await navigator.serviceWorker.register('sw.js');
   const registration = await navigator.serviceWorker.ready;
   registration.active.postMessage('version');
 }

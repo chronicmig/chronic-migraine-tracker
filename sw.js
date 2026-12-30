@@ -1,7 +1,7 @@
 'use strict';
-const VERSION = '1.0.0';               // change this on every release
+const VERSION = '1.0.1';               // change this on every release
 const CACHE = 'tracker-' + VERSION;
-const FILES = ['/', '/index.html', '/style.css', '/app.js', '/manifest.webmanifest', '/icon.png'];
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) =>
